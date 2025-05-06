@@ -1,2 +1,2 @@
-- [Project Charter]()
-- [Decision Matrix](https://github.com/bharath070902/health-dash/wiki/Decision-Matri
+- [Project Charter](https://github.com/bharath070902/health-dash/wiki/Project-Charter)
+- [Decision Matrix](https://github.com/bharath070902/health-dash/wiki/Decision-Matrix)
