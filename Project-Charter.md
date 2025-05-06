@@ -1,5 +1,3 @@
-# Project Charter: HealthDash – Healthcare Decision Support Dashboard
-
 ## Description
 HealthDash is a web-based dashboard application developed to support data-driven decision-making in clinical environments. It aggregates and visualizes key patient and treatment data derived from synthetic electronic health records (EHR) generated via Synthea. The application is designed for use by healthcare administrators, particularly Clinical Operations Managers, to monitor patient demographics, track medication trends, analyze public health data, and predict hospital readmission risks using rule-based logic. By presenting intuitive, interactive charts and metrics, HealthDash empowers users to make informed clinical and operational decisions efficiently.
 
